@@ -1,0 +1,29 @@
+body{
+  font-family: Arial, sans-serif;
+  background-color: #fdf6f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card{
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0,0,0,.1);
+  text-align: center;
+}
+
+img{
+  width: 120px;
+  margin: 15px 0;
+}
+
+a{
+  display: inline-block;
+  margin-top: 15px;
+  text-decoration: none;
+  color: #7b5ea7;
+  font-weight: bold;
+}
